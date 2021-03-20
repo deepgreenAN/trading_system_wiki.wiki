@@ -541,7 +541,7 @@ query_df
 
 
 
-## search (viewを利用する) 
+## viewを利用したsearch(廃止予定)
 
 sqliteのviewを利用して，範囲を指定しておくことでデータの増加による検索速度の低下を防ぐ
 
